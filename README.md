@@ -254,13 +254,13 @@ jobs:
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
+  <a href="https://www.linkedin.com/in/Mohamed Fulail/">
     <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"/>
   </a>
   <a href="https://x.com/YOUR_X_USERNAME">
     <img src="https://img.shields.io/badge/X-F8BBD0?style=for-the-badge&logo=x&logoColor=black" alt="X"/>
   </a>
-  <a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME/">
+  <a href="https://www.instagram.com/_fullaiiil_/">
     <img src="https://img.shields.io/badge/Instagram-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
 </p>
@@ -272,7 +272,7 @@ jobs:
   <a href="https://www.youtube.com/@YOUR_YOUTUBE_USERNAME">
     <img src="https://img.shields.io/badge/YouTube-F8BBD0?style=for-the-badge&logo=youtube&logoColor=black" alt="YouTube"/>
   </a>
-  <a href="mailto:YOUR_PUBLIC_EMAIL@example.com">
+  <a href="mailto:fathimafasmina14@gmail.com">
     <img src="https://img.shields.io/badge/Email-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
